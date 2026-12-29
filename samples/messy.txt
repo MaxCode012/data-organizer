@@ -1,0 +1,11 @@
+John doe 17
+  Alice   Brown;   age: 34;city=Springfield
+bob_smith | 29 | Rivertown
+NAME: carol white
+Dan Green - 41 - Lakeview, age unknown
+  ERIN o'neal  |  22  |  Hilltop
+frank-miller, 55, Oakfield;;
+Grace Lee 38 north shore
+hank   jones
+
+Ivy Moore | 19 | Pine Valley | note: prefers email
